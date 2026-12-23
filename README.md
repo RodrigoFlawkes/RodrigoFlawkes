@@ -1,52 +1,34 @@
-<div align="center">
-
 # Olá, eu sou o Rodrigo 👋
 
-**Construo a família Kromon: aplicativos para desktop, serviços internos e ferramentas para trabalhar com agentes de IA.**
+Construo a família **Kromon**: aplicativos para desktop, serviços internos e ferramentas para trabalhar com agentes de IA. São apps que compartilham a mesma base, com login único, menus padrão e regras comuns, e boa parte do trabalho é feita junto com agentes de IA como Codex e Claude.
 
+📍 São Paulo
 
-</div>
+## ⬇️ Para baixar
 
----
+- [**Kromon Fonte**](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes): instaladores e atualizações para Windows, Linux e Android. [Baixar a versão mais recente](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes/releases/latest)
 
-## Sobre mim
+## 🧩 A família Kromon
 
-Trabalho numa família de aplicativos que compartilham a mesma base: login único, menus padrão e regras comuns. Boa parte desse trabalho é feita junto com agentes de IA (Codex e Claude), com regras do time, decisões registradas e revisão por pull request.
+> A maior parte destes projetos é privada, então a lista descreve cada um sem link para o código.
 
+**Aplicativos**
+- **Kromon Fonte**: central de mídia e documentos. Baixa vídeo ou áudio a partir de links do YouTube, Instagram, TikTok e X, e traz ferramentas de PDF e documentos.
+- **Kromon AI**: monitor, para Windows, dos limites de uso do Codex em contas independentes.
+- **Kromon Studio**: app para Windows que controla a tela do watercooler (TURZX), organiza automações do PC e cria lembretes.
+- **Kromon Agenda**: proposta de página pública para o cliente do suporte marcar reunião com os analistas.
 
-## A família Kromon
+**Serviços e base compartilhada**
+- **Kromon ID**: identidade e sessão compartilhadas, com uma conta por pessoa e login único para os apps Kromon.
+- **Kromon Padrão**: regras de negócio dos menus padrão (Atualizações, Avisos, Mensagem e Suporte), iguais em todos os apps.
+- **Kromon Planilha**: planilha dos relógios de ponto.
 
-> A maior parte destes projetos é **privada**. Por isso a lista abaixo descreve cada um sem link para o código.
+**Agentes de IA e ferramentas**
+- **TypeSafe / Jev**: camada de decisão auditada para agentes, em Python.
+- **T3 Code, frontend customizado**: versão personalizada do frontend do T3 Code para Windows e MacBook.
 
-| Projeto | O que é | Linguagem principal |
-|---|---|---|
-| **Kromon Fonte** | Central de mídia e documentos: baixa vídeo ou áudio a partir de links do YouTube, Instagram, TikTok e X, e traz ferramentas de PDF e documentos. | TypeScript |
-| **Kromon ID** | Serviço de identidade e sessão compartilhado: uma conta por pessoa e login único para os apps Kromon. | TypeScript |
-| **Kromon Carteira** | Controle financeiro de uso individual. | TypeScript |
-| **Kromon AI** | Monitor local, para Windows, dos limites de uso do Codex em contas independentes. | JavaScript |
-| **Kromon Studio** | App local para Windows que controla a tela do watercooler (TURZX), organiza automações do PC e cria lembretes. | JavaScript |
-| **Kromon Agenda** | Página pública para o cliente do suporte marcar uma reunião com os analistas (ainda em fase de proposta). | — |
-| **Kromon Padrão** | Regras de negócio compartilhadas dos menus padrão (Atualizações, Avisos, Mensagem, Suporte), iguais em todos os apps. | JavaScript |
-| **Kromon Planilha** | Planilha dos relógios de ponto. | TypeScript |
-| **TypeSafe / Jev** | Camada de decisão auditada para agentes. | Python |
-| **T3 Code, frontend customizado** | Versão personalizada do frontend do T3 Code para Windows e MacBook. | TypeScript |
+Também mantenho as notas internas do time: as regras e os roteiros de trabalho com os agentes, e o registro de decisões (ADRs) e retrospectivas.
 
-Também mantenho as notas internas do time: **regras-do-time** (regras e roteiros de trabalho com os agentes) e **kromon-decisoes** (decisões, ADRs e retrospectivas).
+## 🛠️ Tecnologias
 
-### Público
-
-- [**kromon-fonte-atualizacoes**](https://github.com/RodrigoFlawkes/kromon-fonte-atualizacoes): instaladores e atualizações do Kromon Fonte para Windows, Linux e Android.
-
-## Tecnologias
-
-Linguagens principais dos meus repositórios: **TypeScript**, **JavaScript** e **Python**.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-
-## Contato
-
-- GitHub: [@RodrigoFlawkes](https://github.com/RodrigoFlawkes)
+**TypeScript** · **JavaScript** · **Python** · **Electron** · **React**
